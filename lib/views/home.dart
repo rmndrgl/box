@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'package:box/core/database/mariadb.dart';
-
 class Home extends StatefulWidget {
 	const Home({
 		super.key,
@@ -12,14 +10,9 @@ class Home extends StatefulWidget {
 }
 
 class HomeView extends State<Home> {
-
-	MariaDB maria = MariaDB();
-
 	@override
 	void initState() {
 		super.initState();
-
-		maria.getConnection();
 	}
 
 	@override
@@ -33,5 +26,4 @@ class HomeView extends State<Home> {
 			)
 		);
 	}
-
 }

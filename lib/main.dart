@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'package:box/views/home.dart';
+import 'views/authentication.dart';
 
 Future<void> main() async {
 	WidgetsFlutterBinding.ensureInitialized();
@@ -23,7 +23,7 @@ class Box extends StatelessWidget {
 				),
 				useMaterial3: true,
 			),
-			home: Home(),
+			home: const AuthGateView(),
 			debugShowCheckedModeBanner: false,
 		);
 	}
