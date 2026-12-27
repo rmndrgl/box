@@ -9,7 +9,6 @@ class MariaDB {
 	MySQLConnection? link;
 
 	Future<MySQLConnection> getConnection() async {
-
 		if (link != null && link!.connected) {
 			return link!;
 		}
